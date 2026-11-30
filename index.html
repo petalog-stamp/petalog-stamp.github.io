@@ -7533,7 +7533,7 @@ const tI = k => `<svg viewBox="0 0 24 24" aria-hidden="true">${TICO[k] || ""}</s
 
 // 無料で登録できる数とキャンペーン（本部のサイトで変えられる。ここは読めなかったときの値）
 const Plan = {
-  free: 50, price: 330, until: Date.parse("2026-12-01T00:00:00+09:00"),
+  free: 50, price: 330, until: Date.parse("2027-01-01T00:00:00+09:00"),
   campaign() { return Date.now() < this.until; },
   untilText() { const d = new Date(this.until - 1); return `${d.getMonth() + 1}月${d.getDate()}日`; },
   daysLeft() { return Math.max(1, Math.ceil((this.until - Date.now()) / 864e5)); },
